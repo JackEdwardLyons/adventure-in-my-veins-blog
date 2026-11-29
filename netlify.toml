@@ -2,4 +2,8 @@
   command = "gridsome build"
   publish = "dist"
 [build.environment]
-  NODE_VERSION = "10"
+  NODE_VERSION = "18"
+  # Webpack 4 (Gridsome 0.7) needs the legacy OpenSSL provider on Node 17+.
+  NODE_OPTIONS = "--openssl-legacy-provider"
+  # This tree still has peer dependency warnings that npm 7+ treats as errors.
+  NPM_FLAGS = "--legacy-peer-deps"
