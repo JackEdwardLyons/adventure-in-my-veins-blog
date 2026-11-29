@@ -1,16 +1,18 @@
 <template>
   <section class="about-the-blog flex-grid text-center">
-    <div class="column" style="margin: 0;">
+    <div class="column" style="margin: 0">
       <g-image :src="this.logoUrl" alt="AIMV logo" class="aimv-logo mt-4" />
-      <div style="max-width: 700px; margin: 0 auto;">
-        <hr style="max-width: 100px; color: rgba(0, 0, 0, 0.5);" />
+      <div style="max-width: 700px; margin: 0 auto">
+        <hr style="max-width: 100px; color: rgba(0, 0, 0, 0.5)" />
         <p class="my-2">
-          An adventure publication crafted for rock climbers and mountain lovers who want to travel the world &amp; build a location independent lifestyle.
+          An adventure publication crafted for rock climbers and mountain lovers
+          who want to travel the world &amp; build a location independent
+          lifestyle.
 
-          <br /><br>Here you'll find tips on how to learn a creative or digital skill (like coding), build a portfolio and become a freelancer, work remotely or even start your own online business from scratch, all while travelling (<em>climbing</em>) around the world 🚀
-          <g-link class="text-link" to="/subscribe">
-            Click here to join the digital dirtbag community
-          </g-link>
+          <br /><br />Here you'll find tips on how to learn a creative or
+          digital skill (like coding), build a portfolio and become a
+          freelancer, work remotely or even start your own online business from
+          scratch, all while travelling (<em>climbing</em>) around the world 🚀
         </p>
         <!-- 
         * Dirtbag: Someone who forgoes material comforts and defies societal norms in pursuit of a nomadic mountaineering lifestyle.
@@ -31,17 +33,17 @@ export default {
   components: {
     InstagramIcon,
     WifiIcon,
-    MailIcon
+    MailIcon,
   },
   data() {
     return {
-      logoUrl: ""
+      logoUrl: "",
     };
   },
   mounted() {
     var style = getComputedStyle(document.body);
     this.logoUrl = JSON.parse(style.getPropertyValue("--logo"));
-  }
+  },
 };
 </script>
 
